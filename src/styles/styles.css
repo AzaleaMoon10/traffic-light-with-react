@@ -1,0 +1,38 @@
+.traffic-light {
+  background-color: black;
+  width: 250px;
+  padding: 5px 0px 5px 0px;
+  margin: auto;
+}
+
+.light, .bright {
+  height: 200px;
+  width: 200px;
+  border-radius: 50%;
+  border: 1px solid #000;
+  margin: auto;
+}
+
+.red-bright {
+  background-image: radial-gradient(rgb(146, 11, 11), rgb(230, 61, 61));
+}
+
+.orange-bright {
+  background-image: radial-gradient(orange, yellow);
+}
+
+.green-bright {
+  background-image: radial-gradient(rgb(5, 117, 5), rgb(90, 238, 70));
+}
+
+.red {
+  background-color: red;
+}
+
+.orange {
+  background-color: orange;
+}
+
+.green {
+  background-color: green;
+}
